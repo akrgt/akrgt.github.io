@@ -209,6 +209,126 @@ function PubsApp() {
 }
 window.PubsApp = PubsApp;
 const PRES = [{
+  date: "2026-11-13",
+  yr: 2026,
+  title: "oTreeオンライン実験の運用設計：クラウドソーシングでの実施とAIとの共同管理",
+  authors: "後藤 晶",
+  venue: "高知工科大学フューチャー・デザイン研究所 oTreeミニワークショップ",
+  place: "高知工科大学",
+  type: "invited",
+  invited: true,
+  tags: ["method"]
+}, {
+  date: "2026-09-13",
+  yr: 2026,
+  title: "大規模言語モデルのリスク態度の検討：BRET課題を用いた13モデル比較",
+  authors: "後藤 晶",
+  venue: "社会情報学会第15回年次大会（2026年社会情報学会大会）",
+  place: "長崎県立大学シーボルト校",
+  type: "oral",
+  invited: false,
+  tags: ["ai"]
+}, {
+  date: "2026-09-05",
+  yr: 2026,
+  title: "大規模言語モデルは地域を差別するのか―都道府県・性別属性を用いた独裁者ゲーム実験による検討―",
+  authors: "後藤 晶",
+  venue: "地域デザイン学会第15回全国大会",
+  place: "東海大学品川キャンパス",
+  type: "oral",
+  invited: false,
+  tags: ["ai", "ineq"]
+}, {
+  date: "2026-09-02",
+  yr: 2026,
+  title: "LLMは他者を攻撃するか：先制攻撃ゲーム実験を用いた検討",
+  authors: "後藤 晶",
+  venue: "第25回情報科学技術フォーラム（FIT2026）選奨セッション",
+  place: "北九州学術研究都市（学研都市ひびきの）",
+  type: "oral",
+  invited: false,
+  tags: ["ai", "coop"]
+}, {
+  date: "2026-09-02",
+  yr: 2026,
+  title: "AIエージェントはダークパターンの影響を受けるのか？：IMC課題を用いた複数LLMの比較実験",
+  authors: "後藤 晶, 日室聡仁",
+  venue: "第25回情報科学技術フォーラム（FIT2026）選奨セッション",
+  place: "北九州学術研究都市（学研都市ひびきの）",
+  type: "oral",
+  invited: false,
+  tags: ["ai", "method"]
+}, {
+  date: "2026-08-30",
+  yr: 2026,
+  title: "大規模言語モデルは誰に与えるのか？：年収・性別・人種を操作した経済ゲーム実験",
+  authors: "後藤 晶",
+  venue: "第40回研究会＆第13回社会コミュニケーション部会",
+  place: "松江市",
+  type: "oral",
+  invited: false,
+  tags: ["ai", "ineq"]
+}, {
+  date: "2026-08-30",
+  yr: 2026,
+  title: "Webの「介入」をすべて分類できるか：9つのAI合議による妥当性と信頼性の検証",
+  authors: "後藤 晶",
+  venue: "第40回研究会＆第13回社会コミュニケーション部会",
+  place: "松江市",
+  type: "oral",
+  invited: false,
+  tags: ["ai", "nudge", "method"]
+}, {
+  date: "2026-08-27",
+  yr: 2026,
+  title: "LLMを用いた公共Webサイトの情報環境評価：47都道府県公式サイトによる情報・選択環境・手続きフレームワークの実証",
+  authors: "後藤 晶",
+  venue: "第177回情報システムと社会環境研究発表会",
+  place: "北星学園大学",
+  type: "oral",
+  invited: false,
+  tags: ["ai", "method"]
+}, {
+  date: "2026-06-27",
+  yr: 2026,
+  title: "反実仮想基準に基づく情報・選択環境・手続きフレームワーク：複数LLM並行運用と評価軸の妥当性の検証",
+  authors: "後藤 晶",
+  venue: "第176回情報システムと社会環境研究発表会",
+  place: "オンライン",
+  type: "oral",
+  invited: false,
+  tags: ["ai", "method"]
+}, {
+  date: "2026-05-17",
+  yr: 2026,
+  title: "AIエージェントはダークパターンの影響を受けるのか？",
+  authors: "後藤 晶, 日室聡仁",
+  venue: "第29回実験社会科学カンファレンス",
+  place: "高知工科大学永国寺キャンパス",
+  type: "oral",
+  invited: false,
+  tags: ["ai", "method"]
+}, {
+  date: "2026-03-01",
+  yr: 2026,
+  title: "大規模言語モデルは被災者をどのように差別するのか？：経済ゲーム実験を用いた検討",
+  authors: "後藤 晶",
+  venue: "情報コミュニケーション学会第23回全国大会",
+  place: "大手前大学さくら夙川キャンパス",
+  type: "oral",
+  invited: false,
+  tags: ["ai"]
+}, {
+  date: "2026-03-01",
+  yr: 2026,
+  title: "大規模言語モデルにおける都道府県によるバイアス：経済ゲーム実験を用いた検討",
+  authors: "後藤 晶",
+  venue: "情報コミュニケーション学会第23回全国大会",
+  place: "大手前大学さくら夙川キャンパス",
+  type: "oral",
+  invited: false,
+  tags: ["ai"]
+}, {
   date: "2025-12-20",
   yr: 2025,
   title: "大規模言語モデルの社会性比較研究：7種の経済ゲーム実験を用いた検証",
