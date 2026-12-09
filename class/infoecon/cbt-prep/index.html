@@ -22,7 +22,7 @@
   --warn:#c74700;
   --warn-soft:#ffeee2;
   --focus:#ffd43d;
-  --focus-ring:#1a1a1a;
+  --focus-ring:#000000;
   --font-body:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo",system-ui,sans-serif;
   --font-mono:ui-monospace,"SF Mono","Cascadia Mono","Consolas",monospace;
 }
@@ -30,51 +30,56 @@
 html{-webkit-text-size-adjust:100%}
 body{
   margin:0; background:var(--paper); color:var(--ink);
-  font-family:var(--font-body); font-size:17px; line-height:1.7;
+  font-family:var(--font-body); font-size:17px; line-height:1.7; letter-spacing:.02em;
 }
 .wrap{max-width:780px; margin:0 auto; padding:32px 18px 72px; display:flex; flex-direction:column; gap:28px}
-header h1{font-size:1.75rem; line-height:1.35; margin:0 0 10px; text-wrap:balance; letter-spacing:.01em}
+header h1{font-size:1.75rem; line-height:1.5; margin:0 0 10px; text-wrap:balance; letter-spacing:.01em}
 header p{margin:0; color:var(--muted)}
-h2{font-size:1.25rem; line-height:1.4; margin:0; text-wrap:balance}
-h3{font-size:1.02rem; margin:0 0 4px}
+h2{font-size:1.25rem; line-height:1.5; margin:0; text-wrap:balance}
+h3{font-size:1.125rem; line-height:1.6; margin:0 0 4px}
 p{margin:0}
 a{color:var(--accent)}
 a{text-underline-offset:.2em}
+a:visited{color:#8b008b}
+a:hover{text-decoration-thickness:3px}
+a:focus-visible{background:var(--focus)}
+.ext{width:1em; height:1em; vertical-align:-.14em; margin-left:.2em; fill:currentColor}
 a:focus-visible,input:focus-visible,summary:focus-visible{outline:4px solid var(--focus-ring); outline-offset:2px; box-shadow:0 0 0 2px var(--focus); border-radius:4px}
 
 /* 全体の流れ */
 .flow{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:8px}
-.flow li{background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 12px 14px; font-size:.92rem; line-height:1.5}
-.flow b{display:block; color:var(--accent); font-size:.875rem; letter-spacing:.06em; margin-bottom:2px}
-.flow span{display:block; color:var(--muted); font-size:.875rem; margin-top:4px}
+.flow li{background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 12px 14px; font-size:1rem; line-height:1.5}
+.flow b{display:block; color:var(--accent); font-size:1rem; letter-spacing:.02em; margin-bottom:2px}
+.flow span{display:block; color:var(--muted); font-size:1rem; margin-top:4px}
 
 /* 手順の章 */
 section.step{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:22px 22px 24px; display:flex; flex-direction:column; gap:16px}
 .step-head{display:flex; align-items:baseline; gap:12px}
+.step-head hgroup{display:flex; align-items:baseline; gap:4px 12px; flex-wrap:wrap}
 .num{flex:none; width:2rem; height:2rem; border-radius:50%; background:var(--accent); color:var(--card); font-weight:700; display:grid; place-items:center; font-size:1rem; line-height:1; transform:translateY(3px)}
-.when{color:var(--muted); font-size:.88rem}
-ol.do{margin:0; padding-left:1.5em; display:flex; flex-direction:column; gap:8px}
-ol.do li{padding-left:.2em}
-ul.plain{margin:0; padding-left:1.3em; display:flex; flex-direction:column; gap:6px}
+.when{margin:0; color:var(--muted); font-size:1rem}
+ul.do{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px}
+ul.do li{display:grid; grid-template-columns:2em 1fr}
+ul.do li > span{min-width:0}
+ul.plain{margin:0; padding-left:1.3em; display:flex; flex-direction:column; gap:8px}
 .os{display:grid; grid-template-columns:1fr 1fr; gap:14px}
 .os > div{border:1px solid var(--line); border-radius:8px; padding:14px 16px; display:flex; flex-direction:column; gap:8px; min-width:0}
 .os h3{color:var(--accent)}
-.note{border-left:4px solid var(--accent); background:var(--accent-soft); padding:12px 16px; border-radius:0 8px 8px 0; font-size:.95rem}
-.warn{border-left:4px solid var(--warn); background:var(--warn-soft); padding:12px 16px; border-radius:0 8px 8px 0; font-size:.95rem}
-code,.key{font-family:var(--font-mono); font-size:.92em; background:var(--accent-soft); padding:.1em .4em; border-radius:4px; overflow-wrap:anywhere}
+.note{border-left:4px solid var(--accent); background:var(--accent-soft); padding:12px 16px; border-radius:0 8px 8px 0; font-size:1rem}
+.warn{border-left:4px solid var(--warn); background:var(--warn-soft); padding:12px 16px; border-radius:0 8px 8px 0; font-size:1rem}
+code,.key{font-family:var(--font-mono); font-size:1em; background:var(--accent-soft); padding:.1em .4em; border-radius:4px; overflow-wrap:anywhere}
 
-/* 3つの文字列 */
-.tbl{overflow-x:auto}
-table{border-collapse:collapse; width:100%; font-size:.94rem; min-width:520px}
-th,td{text-align:left; vertical-align:top; padding:9px 12px; border-bottom:1px solid var(--line)}
-th{color:var(--muted); font-weight:700; font-size:.875rem; white-space:nowrap}
-td:first-child{font-weight:700; white-space:nowrap}
+/* 受け取るもの */
+.kv{margin:0; border-top:1px solid var(--line)}
+.kv div{display:grid; grid-template-columns:10.5em 1fr; gap:4px 16px; padding:10px 4px; border-bottom:1px solid var(--line)}
+.kv dt{font-weight:700}
+.kv dd{margin:0}
 
 /* リンク集 */
 .links{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px}
 .links li{border:1px solid var(--line); border-radius:8px; padding:12px 16px; display:flex; flex-direction:column; gap:2px}
 .links a{font-weight:700; overflow-wrap:anywhere}
-.links span{color:var(--muted); font-size:.9rem}
+.links span{color:var(--muted); font-size:1rem}
 /* 困ったとき */
 details{border:1px solid var(--line); border-radius:8px; padding:0 16px; background:var(--card)}
 details + details{margin-top:8px}
@@ -82,18 +87,19 @@ summary{cursor:pointer; padding:12px 0; font-weight:700}
 details > p{padding:0 0 14px; color:var(--ink)}
 
 /* チェックリスト */
-.check{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:2px}
+.check{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:4px}
 .check label{display:flex; gap:12px; align-items:flex-start; padding:9px 10px; border-radius:8px; cursor:pointer}
 .check label:hover{background:var(--accent-soft)}
 .check input{flex:none; width:1.25rem; height:1.25rem; margin-top:.35rem; accent-color:var(--accent)}
 .check input:checked + span{color:var(--muted); text-decoration:line-through}
-.progress{color:var(--muted); font-size:.9rem}
+.progress{color:var(--muted); font-size:1rem}
 footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); padding-top:16px}
 
 @media (max-width:620px){
   body{font-size:16px}
   .flow{grid-template-columns:1fr 1fr}
   .os{grid-template-columns:1fr}
+  .kv div{grid-template-columns:1fr}
   section.step{padding:18px 16px 20px}
 }
 @media print{
@@ -111,12 +117,12 @@ footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); 
   <p>学期末試験は，自分のパソコンで受ける試験（CBT）です．その前に，同じツールを使って確認テストを自宅から1回受けます．このページの順に進めれば，学期末試験と同じ流れをひととおり体験できます．</p>
 </header>
 
-<ol class="flow" aria-label="全体の流れ">
+<ul class="flow" aria-label="全体の流れ">
   <li><b>STEP 1</b>SEB を入れる<span>10分ほど</span></li>
   <li><b>STEP 2</b>入ったことを確かめる<span>1分</span></li>
   <li><b>STEP 3</b>確認テストを受ける<span>期間内に自宅から</span></li>
   <li><b>STEP 4</b>学期末試験に備える<span>チェックリスト</span></li>
-</ol>
+</ul>
 
 <section class="step" aria-labelledby="s0">
   <div class="step-head"><h2 id="s0">はじめに知っておくこと</h2></div>
@@ -130,28 +136,28 @@ footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); 
 </section>
 
 <section class="step" aria-labelledby="s1">
-  <div class="step-head"><span class="num" aria-hidden="true">1</span><h2 id="s1">SEB を入れる</h2><span class="when">確認テストの前日まで</span></div>
+  <div class="step-head"><span class="num" aria-hidden="true">1</span><hgroup><h2 id="s1">SEB を入れる</h2><p class="when">確認テストの前日まで</p></hgroup></div>
   <p>自分のパソコンに合うファイルをダウンロードします．無料です．この授業では，Windows は <strong>バージョン 3.10.3</strong>，Mac は <strong>バージョン 3.7.2</strong> を使います．</p>
   <div class="os">
     <div>
       <h3>Windows</h3>
-      <ol class="do">
-        <li><a href="https://github.com/SafeExamBrowser/seb-win-refactoring/releases/download/v3.10.3/SEB_3.10.3.960_SetupBundle.exe">Windows 用の SEB 3.10.3 をダウンロードする</a>．</li>
-        <li><code>SEB_3.10.3.960_SetupBundle.exe</code> が保存される．</li>
-        <li>保存したファイルを開き，画面の案内に従って最後まで進める．</li>
-      </ol>
+      <ul class="do">
+        <li><span>1．</span><span><a href="https://github.com/SafeExamBrowser/seb-win-refactoring/releases/download/v3.10.3/SEB_3.10.3.960_SetupBundle.exe">Windows 用の SEB 3.10.3 をダウンロードする（exe ファイル，約400MB）</a>．</span></li>
+        <li><span>2．</span><span><code>SEB_3.10.3.960_SetupBundle.exe</code> が保存される．</span></li>
+        <li><span>3．</span><span>保存したファイルを開き，画面の案内に従って最後まで進める．</span></li>
+      </ul>
     </div>
     <div>
       <h3>Mac</h3>
-      <ol class="do">
-        <li><a href="https://github.com/SafeExamBrowser/seb-mac/releases/download/3.7.2/SafeExamBrowser-3.7.2.dmg">Mac 用の SEB 3.7.2 をダウンロードする</a>．</li>
-        <li><code>SafeExamBrowser-3.7.2.dmg</code> が保存される．</li>
-        <li>dmg を開き，Safe Exam Browser をアプリケーションフォルダに入れる．</li>
-        <li>初回に確認の表示が出たら「開く」を選ぶ．</li>
-      </ol>
+      <ul class="do">
+        <li><span>1．</span><span><a href="https://github.com/SafeExamBrowser/seb-mac/releases/download/3.7.2/SafeExamBrowser-3.7.2.dmg">Mac 用の SEB 3.7.2 をダウンロードする（dmg ファイル，約11MB）</a>．</span></li>
+        <li><span>2．</span><span><code>SafeExamBrowser-3.7.2.dmg</code> が保存される．</span></li>
+        <li><span>3．</span><span>dmg を開き，Safe Exam Browser をアプリケーションフォルダに入れる．</span></li>
+        <li><span>4．</span><span>初回に確認の表示が出たら「開く」を選ぶ．</span></li>
+      </ul>
     </div>
   </div>
-  <p class="note">上のリンクは，Safe Exam Browser の公式の配布ファイルに直接つながっています．押すとすぐにダウンロードが始まります．うまく始まらないときは，<a href="https://safeexambrowser.org/download_en.html" target="_blank" rel="noopener">公式サイトのダウンロードページ</a>（英語）から同じバージョンを選んでください．</p>
+  <p class="note"><strong>補足：</strong>上のリンクは，Safe Exam Browser の公式の配布ファイルに直接つながっています．押すとすぐにダウンロードが始まります．うまく始まらないときは，<a href="https://safeexambrowser.org/download_en.html" target="_blank" rel="noopener">公式サイトのダウンロードページ<svg class="ext" role="img" aria-label="新しいタブを開きます" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>（英語）から同じバージョンを選んでください．</p>
 </section>
 
 <section class="step" aria-labelledby="s2">
@@ -167,53 +173,49 @@ footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); 
     </div>
   </div>
   <p>あわせて，自分の <strong>TAO のログイン ID とパスワード</strong>を手元に用意してください．確認テストでも学期末試験でも使います．</p>
-  <p class="note">TAO のログイン ID とパスワードは，どちらも次のページで各自確認できます．開くとサインインを求められるので，大学のアカウントでサインインしてください．SEB を立ち上げる前に開いて，控えておいてください．<br><a href="https://apps.powerapps.com/play/e/default-bac80645-f7dd-462a-85eb-c5372378adf1/a/7f9819e1-3db0-449d-9dfb-a5c1a5807baf?tenantId=bac80645-f7dd-462a-85eb-c5372378adf1&amp;hint=9298546f-ddb6-4b56-a845-d653e5142177&amp;sourcetime=1785907552946" target="_blank" rel="noopener">TAO のログイン ID とパスワードを確認するページを開く</a></p>
+  <p class="note"><strong>補足：</strong>TAO のログイン ID とパスワードは，どちらも次のページで各自確認できます．開くとサインインを求められるので，大学のアカウントでサインインしてください．SEB を立ち上げる前に開いて，控えておいてください．<br><a href="https://apps.powerapps.com/play/e/default-bac80645-f7dd-462a-85eb-c5372378adf1/a/7f9819e1-3db0-449d-9dfb-a5c1a5807baf?tenantId=bac80645-f7dd-462a-85eb-c5372378adf1&amp;hint=9298546f-ddb6-4b56-a845-d653e5142177&amp;sourcetime=1785907552946" target="_blank" rel="noopener">TAO のログイン ID とパスワードを確認するページを開く<svg class="ext" role="img" aria-label="新しいタブを開きます" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a></p>
 </section>
 
 <section class="step" aria-labelledby="s3">
-  <div class="step-head"><span class="num" aria-hidden="true">3</span><h2 id="s3">確認テストを受ける</h2><span class="when">学期末試験の予行を兼ねます</span></div>
+  <div class="step-head"><span class="num" aria-hidden="true">3</span><hgroup><h2 id="s3">確認テストを受ける</h2><p class="when">学期末試験の予行を兼ねます</p></hgroup></div>
   <p>確認テストは，期間内に自宅などから各自で受けます．手順は学期末試験と同じです．ここで一度通しておけば，当日に迷いません．</p>
 
   <h3>先にそろえるもの</h3>
   <p>Oh-o! Meiji のお知らせから，次の4つを受け取ります．</p>
-  <div class="tbl">
-    <table>
-      <thead><tr><th>もの</th><th>使う場面</th></tr></thead>
-      <tbody>
-        <tr><td>試験ファイル</td><td>これを開くと SEB が立ち上がります．デスクトップなどに保存しておきます．</td></tr>
-        <tr><td>開始用パスワード</td><td>試験ファイルを開いた直後に聞かれます．</td></tr>
-        <tr><td>認証コード</td><td>TAO でテストを始めるときに聞かれます．</td></tr>
-        <tr><td>終了用パスワード</td><td>SEB を閉じるときに聞かれます．</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="warn"><strong>始める前に．</strong>SEB が動くとほかのアプリを開けなくなります．上の3つの文字列と TAO の ID・パスワードは，紙に書くかスマートフォンに表示して，パソコンの外で見られるようにしてください．作業中のファイルは保存して閉じておきます．</p>
+  <dl class="kv">
+    <div><dt>試験ファイル</dt><dd>これを開くと SEB が立ち上がります．デスクトップなどに保存しておきます．</dd></div>
+    <div><dt>開始用パスワード</dt><dd>試験ファイルを開いた直後に聞かれます．</dd></div>
+    <div><dt>認証コード</dt><dd>TAO でテストを始めるときに聞かれます．</dd></div>
+    <div><dt>終了用パスワード</dt><dd>SEB を閉じるときに聞かれます．</dd></div>
+  </dl>
+  <p class="warn"><strong>注意：始める前に．</strong>SEB が動くとほかのアプリを開けなくなります．上の3つの文字列と TAO の ID・パスワードは，紙に書くかスマートフォンに表示して，パソコンの外で見られるようにしてください．作業中のファイルは保存して閉じておきます．</p>
 
   <h3>受ける手順</h3>
-  <ol class="do">
-    <li>パソコンを電源につなぎ，インターネットにつながっていることを確かめる．</li>
-    <li>保存した<strong>試験ファイル</strong>を開く．立ち上がるまで1分ほどかかることがあります．</li>
-    <li><strong>開始用パスワード</strong>を入れて「Confirm」を押す．</li>
-    <li>TAO のログイン画面が出るので，自分の <strong>ID とパスワード</strong>でログインする．</li>
-    <li>一覧から受けるテストを選んで始める．<strong>認証コード</strong>を聞かれたら入力する．開始時刻より前は始められません．</li>
-    <li>問題に答える．問題は行き来できます．</li>
-    <li>最後まで答えたら，画面の案内に従って<strong>回答を提出</strong>する．</li>
-    <li>提出が済んだことを確かめてから，画面右下の電源のマークを押し，<strong>終了用パスワード</strong>を入れて「Confirm」を押す．</li>
-  </ol>
+  <ul class="do">
+        <li><span>1．</span><span>パソコンを電源につなぎ，インターネットにつながっていることを確かめる．</span></li>
+        <li><span>2．</span><span>保存した<strong>試験ファイル</strong>を開く．立ち上がるまで1分ほどかかることがあります．</span></li>
+        <li><span>3．</span><span><strong>開始用パスワード</strong>を入れて「Confirm」を押す．</span></li>
+        <li><span>4．</span><span>TAO のログイン画面が出るので，自分の <strong>ID とパスワード</strong>でログインする．</span></li>
+        <li><span>5．</span><span>一覧から受けるテストを選んで始める．<strong>認証コード</strong>を聞かれたら入力する．開始時刻より前は始められません．</span></li>
+        <li><span>6．</span><span>問題に答える．問題は行き来できます．</span></li>
+        <li><span>7．</span><span>最後まで答えたら，画面の案内に従って<strong>回答を提出</strong>する．</span></li>
+        <li><span>8．</span><span>提出が済んだことを確かめてから，画面右下の電源のマークを押し，<strong>終了用パスワード</strong>を入れて「Confirm」を押す．</span></li>
+      </ul>
 
   <div class="warn">
-    <p><strong>受験中にしてはいけないこと</strong></p>
+    <p><strong>注意：受験中にしてはいけないこと</strong></p>
     <ul class="plain">
       <li>パソコンをスリープさせる．</li>
       <li>ノートパソコンの画面を閉じる．</li>
       <li>回答を提出する前に SEB を終了する．</li>
     </ul>
   </div>
-  <p class="note">締め切りの時刻になると，途中でも回答は自動で提出されます．時間に余裕をもって始めてください．</p>
+  <p class="note"><strong>補足：</strong>締め切りの時刻になると，途中でも回答は自動で提出されます．時間に余裕をもって始めてください．</p>
 </section>
 
 <section class="step" aria-labelledby="s4">
   <div class="step-head"><h2 id="s4">困ったとき</h2></div>
+  <p>SEB が入らない，起動しないときは，確認テストの期間が終わる前に担当教員に相談してください．学期末試験の直前では対応が間に合いません．そのほかの場合は，当てはまる項目を開いてください．</p>
   <div>
     <details>
       <summary>パスワードが通らない</summary>
@@ -239,7 +241,7 @@ footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); 
 </section>
 
 <section class="step" aria-labelledby="s5">
-  <div class="step-head"><span class="num" aria-hidden="true">4</span><h2 id="s5">学期末試験に備える</h2><span class="when">試験の前日までに</span></div>
+  <div class="step-head"><span class="num" aria-hidden="true">4</span><hgroup><h2 id="s5">学期末試験に備える</h2><p class="when">試験の前日までに</p></hgroup></div>
   <p>学期末試験は教室で受けます．確認テストと違う点は2つです．</p>
   <ul class="plain">
     <li>自宅の回線ではなく，<strong>大学のネットワーク</strong>につないで受けます．</li>
@@ -260,10 +262,10 @@ footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); 
   <div class="step-head"><h2 id="s6">リンク集</h2></div>
   <p>この手引きに出てくるリンクをまとめました．</p>
   <ul class="links">
-    <li><a href="https://github.com/SafeExamBrowser/seb-win-refactoring/releases/download/v3.10.3/SEB_3.10.3.960_SetupBundle.exe">Safe Exam Browser 3.10.3 のダウンロード（Windows）</a><span>押すとダウンロードが始まります．</span></li>
-    <li><a href="https://github.com/SafeExamBrowser/seb-mac/releases/download/3.7.2/SafeExamBrowser-3.7.2.dmg">Safe Exam Browser 3.7.2 のダウンロード（Mac）</a><span>押すとダウンロードが始まります．</span></li>
-    <li><a href="https://safeexambrowser.org/download_en.html" target="_blank" rel="noopener">Safe Exam Browser の公式サイト（ダウンロードページ）</a><span>英語のページです．</span></li>
-    <li><a href="https://apps.powerapps.com/play/e/default-bac80645-f7dd-462a-85eb-c5372378adf1/a/7f9819e1-3db0-449d-9dfb-a5c1a5807baf?tenantId=bac80645-f7dd-462a-85eb-c5372378adf1&amp;hint=9298546f-ddb6-4b56-a845-d653e5142177&amp;sourcetime=1785907552946" target="_blank" rel="noopener">TAO のログイン ID とパスワードを確認するページ</a><span>大学のアカウントでのサインインが必要です．</span></li>
+    <li><a href="https://github.com/SafeExamBrowser/seb-win-refactoring/releases/download/v3.10.3/SEB_3.10.3.960_SetupBundle.exe">Safe Exam Browser 3.10.3 のダウンロード（Windows，exe ファイル，約400MB）</a><span>押すとダウンロードが始まります．</span></li>
+    <li><a href="https://github.com/SafeExamBrowser/seb-mac/releases/download/3.7.2/SafeExamBrowser-3.7.2.dmg">Safe Exam Browser 3.7.2 のダウンロード（Mac，dmg ファイル，約11MB）</a><span>押すとダウンロードが始まります．</span></li>
+    <li><a href="https://safeexambrowser.org/download_en.html" target="_blank" rel="noopener">Safe Exam Browser の公式サイト（ダウンロードページ）<svg class="ext" role="img" aria-label="新しいタブを開きます" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a><span>英語のページです．</span></li>
+    <li><a href="https://apps.powerapps.com/play/e/default-bac80645-f7dd-462a-85eb-c5372378adf1/a/7f9819e1-3db0-449d-9dfb-a5c1a5807baf?tenantId=bac80645-f7dd-462a-85eb-c5372378adf1&amp;hint=9298546f-ddb6-4b56-a845-d653e5142177&amp;sourcetime=1785907552946" target="_blank" rel="noopener">TAO のログイン ID とパスワードを確認するページ<svg class="ext" role="img" aria-label="新しいタブを開きます" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a><span>大学のアカウントでのサインインが必要です．</span></li>
   </ul>
 </section>
 
