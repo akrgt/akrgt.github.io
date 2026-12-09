@@ -1048,6 +1048,10 @@
     .topbar-inner { padding: 12px 20px; }
     .top-nav { display: none; }
   }
+  .top-nav a.nav-askbar { background: #f2b233; color: #1c1a17; padding: 3px 10px; border-radius: 999px; font-weight: 700; }
+  .top-nav a.nav-askbar:hover { background: #1c1a17; color: #fff; }
+  @media (max-width: 1250px) { .top-nav { gap: 10px; } }
+  @media (max-width: 1180px) { .top-nav { gap: 7px; font-size: 10.5px; letter-spacing: 0.03em; } .top-nav a.nav-askbar { padding: 3px 8px; } }
   .brand { white-space: nowrap; flex-shrink: 0; }
   .top-nav { gap: 17px; }
   @media (max-width: 1250px) { .brand .en { display: none; } .top-nav { gap: 13px; } }
@@ -1087,6 +1091,7 @@
       <a href="#awards">Awards</a>
       <a href="#teaching">Teaching</a>
       <a href="#impact">Impact</a>
+      <a href="https://app.m-beer.xyz/" class="nav-askbar">Askbar</a>
       <a href="https://m-beer.xyz/">Collaborate</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -1523,7 +1528,7 @@
 <footer>
   <div class="footer-inner">
     <div class="copy">© 2026 Akira Goto, School of Information and Communication, Meiji University.</div>
-    <div class="built">Last updated <span id="lastUpdated">2026.11</span> · v1.0</div>
+    <div class="built">Last updated <span id="lastUpdated">2026.12</span> · v1.0</div>
   </div>
 </footer>
 
