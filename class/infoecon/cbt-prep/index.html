@@ -45,8 +45,8 @@ a:focus-visible,input:focus-visible,summary:focus-visible{outline:4px solid var(
 /* 全体の流れ */
 .flow{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:8px}
 .flow li{background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 12px 14px; font-size:.92rem; line-height:1.5}
-.flow b{display:block; color:var(--accent); font-size:.8rem; letter-spacing:.06em; margin-bottom:2px}
-.flow span{display:block; color:var(--muted); font-size:.82rem; margin-top:4px}
+.flow b{display:block; color:var(--accent); font-size:.875rem; letter-spacing:.06em; margin-bottom:2px}
+.flow span{display:block; color:var(--muted); font-size:.875rem; margin-top:4px}
 
 /* 手順の章 */
 section.step{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:22px 22px 24px; display:flex; flex-direction:column; gap:16px}
@@ -61,15 +61,14 @@ ul.plain{margin:0; padding-left:1.3em; display:flex; flex-direction:column; gap:
 .os h3{color:var(--accent)}
 .note{border-left:4px solid var(--accent); background:var(--accent-soft); padding:12px 16px; border-radius:0 8px 8px 0; font-size:.95rem}
 .warn{border-left:4px solid var(--warn); background:var(--warn-soft); padding:12px 16px; border-radius:0 8px 8px 0; font-size:.95rem}
-.warn strong{color:var(--warn)}
 code,.key{font-family:var(--font-mono); font-size:.92em; background:var(--accent-soft); padding:.1em .4em; border-radius:4px; overflow-wrap:anywhere}
 
 /* 3つの文字列 */
 .tbl{overflow-x:auto}
 table{border-collapse:collapse; width:100%; font-size:.94rem; min-width:520px}
 th,td{text-align:left; vertical-align:top; padding:9px 12px; border-bottom:1px solid var(--line)}
-th{color:var(--muted); font-weight:600; font-size:.84rem; white-space:nowrap}
-td:first-child{font-weight:600; white-space:nowrap}
+th{color:var(--muted); font-weight:700; font-size:.875rem; white-space:nowrap}
+td:first-child{font-weight:700; white-space:nowrap}
 
 /* リンク集 */
 .links{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px}
@@ -79,7 +78,7 @@ td:first-child{font-weight:600; white-space:nowrap}
 /* 困ったとき */
 details{border:1px solid var(--line); border-radius:8px; padding:0 16px; background:var(--card)}
 details + details{margin-top:8px}
-summary{cursor:pointer; padding:12px 0; font-weight:600}
+summary{cursor:pointer; padding:12px 0; font-weight:700}
 details > p{padding:0 0 14px; color:var(--ink)}
 
 /* チェックリスト */
@@ -89,7 +88,7 @@ details > p{padding:0 0 14px; color:var(--ink)}
 .check input{flex:none; width:1.25rem; height:1.25rem; margin-top:.35rem; accent-color:var(--accent)}
 .check input:checked + span{color:var(--muted); text-decoration:line-through}
 .progress{color:var(--muted); font-size:.9rem}
-footer{color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); padding-top:16px}
+footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); padding-top:16px}
 
 @media (max-width:620px){
   body{font-size:16px}
@@ -132,27 +131,27 @@ footer{color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); p
 
 <section class="step" aria-labelledby="s1">
   <div class="step-head"><span class="num" aria-hidden="true">1</span><h2 id="s1">SEB を入れる</h2><span class="when">確認テストの前日まで</span></div>
-  <p>Safe Exam Browser の公式サイトから，自分のパソコンに合うファイルをダウンロードします．無料です．ページは英語ですが，押すのは「Download」のボタンだけです．</p>
+  <p>自分のパソコンに合うファイルをダウンロードします．無料です．この授業では，Windows は <strong>バージョン 3.10.3</strong>，Mac は <strong>バージョン 3.7.2</strong> を使います．</p>
   <div class="os">
     <div>
       <h3>Windows</h3>
       <ol class="do">
-        <li><a href="https://safeexambrowser.org/download_en.html#Windows" target="_blank" rel="noopener">Windows 用のダウンロードページを開く</a>．</li>
-        <li>「Download」を押して <code>SEB_○.○.○_SetupBundle.exe</code> を保存する．</li>
+        <li><a href="https://github.com/SafeExamBrowser/seb-win-refactoring/releases/download/v3.10.3/SEB_3.10.3.960_SetupBundle.exe">Windows 用の SEB 3.10.3 をダウンロードする</a>．</li>
+        <li><code>SEB_3.10.3.960_SetupBundle.exe</code> が保存される．</li>
         <li>保存したファイルを開き，画面の案内に従って最後まで進める．</li>
       </ol>
     </div>
     <div>
       <h3>Mac</h3>
       <ol class="do">
-        <li><a href="https://safeexambrowser.org/download_en.html#MacOSX" target="_blank" rel="noopener">Mac 用のダウンロードページを開く</a>．</li>
-        <li>「Download」を押して <code>SafeExamBrowser-○.○.○.dmg</code> を保存する．</li>
+        <li><a href="https://github.com/SafeExamBrowser/seb-mac/releases/download/3.7.2/SafeExamBrowser-3.7.2.dmg">Mac 用の SEB 3.7.2 をダウンロードする</a>．</li>
+        <li><code>SafeExamBrowser-3.7.2.dmg</code> が保存される．</li>
         <li>dmg を開き，Safe Exam Browser をアプリケーションフォルダに入れる．</li>
         <li>初回に確認の表示が出たら「開く」を選ぶ．</li>
       </ol>
     </div>
   </div>
-  <p class="note">ファイル名の数字はバージョンです．ページのいちばん上にある最新のものを使ってください．担当教員からバージョンの指定があったときは，そちらに従ってください．</p>
+  <p class="note">上のリンクは，Safe Exam Browser の公式の配布ファイルに直接つながっています．押すとすぐにダウンロードが始まります．うまく始まらないときは，<a href="https://safeexambrowser.org/download_en.html" target="_blank" rel="noopener">公式サイトのダウンロードページ</a>（英語）から同じバージョンを選んでください．</p>
 </section>
 
 <section class="step" aria-labelledby="s2">
@@ -259,10 +258,11 @@ footer{color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); p
 
 <section class="step" aria-labelledby="s6">
   <div class="step-head"><h2 id="s6">リンク集</h2></div>
-  <p>この手引きに出てくるリンクをまとめました．どれも新しいタブで開きます．</p>
+  <p>この手引きに出てくるリンクをまとめました．</p>
   <ul class="links">
-    <li><a href="https://safeexambrowser.org/download_en.html#Windows" target="_blank" rel="noopener">Safe Exam Browser のダウンロード（Windows）</a><span>公式サイト．英語のページです．</span></li>
-    <li><a href="https://safeexambrowser.org/download_en.html#MacOSX" target="_blank" rel="noopener">Safe Exam Browser のダウンロード（Mac）</a><span>公式サイト．英語のページです．</span></li>
+    <li><a href="https://github.com/SafeExamBrowser/seb-win-refactoring/releases/download/v3.10.3/SEB_3.10.3.960_SetupBundle.exe">Safe Exam Browser 3.10.3 のダウンロード（Windows）</a><span>押すとダウンロードが始まります．</span></li>
+    <li><a href="https://github.com/SafeExamBrowser/seb-mac/releases/download/3.7.2/SafeExamBrowser-3.7.2.dmg">Safe Exam Browser 3.7.2 のダウンロード（Mac）</a><span>押すとダウンロードが始まります．</span></li>
+    <li><a href="https://safeexambrowser.org/download_en.html" target="_blank" rel="noopener">Safe Exam Browser の公式サイト（ダウンロードページ）</a><span>英語のページです．</span></li>
     <li><a href="https://apps.powerapps.com/play/e/default-bac80645-f7dd-462a-85eb-c5372378adf1/a/7f9819e1-3db0-449d-9dfb-a5c1a5807baf?tenantId=bac80645-f7dd-462a-85eb-c5372378adf1&amp;hint=9298546f-ddb6-4b56-a845-d653e5142177&amp;sourcetime=1785907552946" target="_blank" rel="noopener">TAO のログイン ID とパスワードを確認するページ</a><span>大学のアカウントでのサインインが必要です．</span></li>
   </ul>
 </section>
