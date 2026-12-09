@@ -1070,6 +1070,24 @@
   .wip-desc { font-size: 14px; line-height: 1.8; color: var(--ink-2, var(--ink)); flex: 1; }
   .wip-go { font-size: 13px; color: var(--accent); letter-spacing: 0.04em; }
   @media (max-width: 960px) { .wip-head { grid-template-columns: 1fr; } .wip-label { grid-row: auto; margin-bottom: 6px; } .wip-grid { grid-template-columns: 1fr; } }
+  .proj .p-support { margin-top: 8px; font-size: 12.5px; line-height: 1.7; color: var(--muted); }
+  .askb { background: #1c1a17; color: #fff; margin: 8px 0 24px; border-radius: 6px; max-width: calc(100vw - 40px); box-sizing: border-box; }
+  .askb-in { display: flex; gap: 40px; align-items: flex-start; padding: 48px 52px; }
+  .askb-icon { width: 120px; height: 120px; border-radius: 26px; flex: 0 0 auto; }
+  .askb-main { flex: 1; min-width: 0; }
+  .askb-label { font-size: 13px; letter-spacing: 0.08em; color: #f2b233; font-weight: 700; }
+  .askb-h { font-family: var(--serif); font-weight: 700; font-size: 40px; line-height: 1.25; margin: 6px 0 14px; color: #fff; }
+  .askb-h small { font-size: 18px; font-weight: 500; color: #e9e5dd; margin-left: 10px; }
+  .askb-lead { margin: 0 0 14px; font-size: 15.5px; line-height: 1.9; color: #e9e5dd; }
+  .askb-pts { margin: 0 0 22px; padding-left: 1.2em; font-size: 14.5px; line-height: 1.85; color: #d8d3ca; }
+  .askb-pts b { color: #fff; }
+  .askb-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .askb-btns a { display: inline-block; padding: 11px 22px; border-radius: 4px; font-size: 14px; font-weight: 700; text-decoration: none; }
+  .askb-b1 { background: #f2b233; color: #1c1a17 !important; }
+  .askb-b2 { border: 1px solid #fff; color: #fff !important; }
+  .askb-btns a:hover { opacity: .85; }
+  .askb-note { align-self: center; font-size: 13px; color: #d8d3ca; border: 1px dashed #8a857c; padding: 9px 16px; border-radius: 4px; }
+  @media (max-width: 760px) { .askb-in { flex-direction: column; gap: 20px; padding: 32px 24px; } .askb-icon { width: 84px; height: 84px; border-radius: 18px; } .askb-h { font-size: 30px; } .askb-h small { display: block; margin: 4px 0 0; } }
 </style>
 </head>
 <body>
@@ -1209,6 +1227,19 @@
 
   </div>
 </section>
+
+<div class="askb">
+  <div class="askb-in">
+    <img class="askb-icon" src="assets/askbar_icon.png" alt="Askbar のアイコン" width="120" height="120">
+    <div class="askb-main">
+      <span class="askb-label">現在開発中の社会科学実験・行動科学実験アプリ</span>
+      <h2 class="askb-h">Askbar <small>研究に参加できるアプリ</small></h2>
+      <p class="askb-lead">オンラインの実験や調査に、AI が人の代わりに答えられる時代になりました。Askbar は、実験や調査に、スマートフォンの専用アプリの中でだけ答えてもらう仕組みです。iPhone 版は App Store で公開中で、Android 版は開発中です。</p>
+      <ul class="askb-pts"><li><b>参加する方</b>：タスクを選んでアプリの中で答え、謝礼のポイントを受け取れます。</li><li><b>研究者の方</b>：oTree の実験をほぼそのまま載せられ、ページにいた時間や入力の速さも、回答と合わせて出せます。</li></ul>
+      <div class="askb-btns"><a class="askb-b1" href="https://apps.apple.com/jp/app/askbar/id6829803669">App Store で見る</a><a class="askb-b2" href="https://app.m-beer.xyz/">Askbar のページへ</a><a class="askb-b2" href="https://app.m-beer.xyz/researchers.html">研究者の方へ</a><span class="askb-note">Android 版は開発中</span></div>
+    </div>
+  </div>
+</div>
 
 <div class="wip">
   <div class="wip-head"><span class="wip-label">Work in progress</span><h2 class="wip-h">執筆中の本</h2><p class="wip-lead">本の草稿の一部を公開しています。ご意見や出版のご相談をお待ちしています。</p></div>
@@ -1443,6 +1474,7 @@
       <h4>クラウドソーシング・パネル調査<br>—— 幸福度・信頼・社会的選好を同じ人に隔月で調査・実験</h4>
       <div class="p-funder">2022年7月から2か月に1回、同じ参加者に質問紙と経済ゲームへの回答を依頼（27回目を実施中）</div>
       <div class="p-role">METHOD / oTree によるオンライン調査・経済ゲーム</div>
+      <div class="p-support">継続のための共同研究や研究費のご相談も歓迎しています。</div>
     </div>
 
     <div class="proj">
