@@ -47,7 +47,7 @@ a:focus-visible{background:var(--focus)}
 a:focus-visible,input:focus-visible,summary:focus-visible{outline:4px solid var(--focus-ring); outline-offset:2px; box-shadow:0 0 0 2px var(--focus); border-radius:4px}
 
 /* 全体の流れ */
-.flow{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:8px}
+.flow{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(5,1fr); gap:8px}
 .flow li{background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 12px 14px; font-size:1rem; line-height:1.5}
 .flow b{display:block; color:var(--accent); font-size:1rem; letter-spacing:.02em; margin-bottom:2px}
 .flow span{display:block; color:var(--muted); font-size:1rem; margin-top:4px}
@@ -119,9 +119,10 @@ footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); 
 
 <ul class="flow" aria-label="全体の流れ">
   <li><b>STEP 1</b>SEB を入れる<span>10分ほど</span></li>
-  <li><b>STEP 2</b>入ったことを確かめる<span>1分</span></li>
-  <li><b>STEP 3</b>確認テストを受ける<span>期間内に自宅から</span></li>
-  <li><b>STEP 4</b>学期末試験に備える<span>チェックリスト</span></li>
+  <li><b>STEP 2</b>SEB を確かめる<span>1分</span></li>
+  <li><b>STEP 3</b>パスワードを変える<span>5分ほど</span></li>
+  <li><b>STEP 4</b>確認テストを受ける<span>期間内に</span></li>
+  <li><b>STEP 5</b>学期末試験に備える<span>最終確認</span></li>
 </ul>
 
 <section class="step" aria-labelledby="s0">
@@ -172,12 +173,25 @@ footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); 
       <p>アプリケーションフォルダに「Safe Exam Browser」があれば，入っています．</p>
     </div>
   </div>
-  <p>あわせて，自分の <strong>TAO のログイン ID とパスワード</strong>を手元に用意してください．確認テストでも学期末試験でも使います．</p>
-  <p class="note"><strong>補足：</strong>TAO のログイン ID とパスワードは，どちらも次のページで各自確認できます．開くとサインインを求められるので，大学のアカウントでサインインしてください．SEB を立ち上げる前に開いて，控えておいてください．<br><a href="https://apps.powerapps.com/play/e/default-bac80645-f7dd-462a-85eb-c5372378adf1/a/7f9819e1-3db0-449d-9dfb-a5c1a5807baf?tenantId=bac80645-f7dd-462a-85eb-c5372378adf1&amp;hint=9298546f-ddb6-4b56-a845-d653e5142177&amp;sourcetime=1785907552946" target="_blank" rel="noopener">TAO のログイン ID とパスワードを確認するページを開く<svg class="ext" role="img" aria-label="新しいタブを開きます" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a></p>
+</section>
+
+<section class="step" aria-labelledby="s7">
+  <div class="step-head"><span class="num" aria-hidden="true">3</span><hgroup><h2 id="s7">TAO のパスワードを変える</h2><p class="when">確認テストの前日まで</p></hgroup></div>
+  <p>TAO に初めてログインすると，パスワードの変更を求められます．変更を済ませるまでは，何度ログインしても変更の画面に戻り，試験の画面に進めません．確認テストの前に，必ず済ませておいてください．</p>
+  <p>この作業に SEB は使いません．ふだん使っているブラウザで行います．</p>
+  <ul class="do">
+    <li><span>1．</span><span><a href="https://apps.powerapps.com/play/e/default-bac80645-f7dd-462a-85eb-c5372378adf1/a/7f9819e1-3db0-449d-9dfb-a5c1a5807baf?tenantId=bac80645-f7dd-462a-85eb-c5372378adf1&amp;hint=9298546f-ddb6-4b56-a845-d653e5142177&amp;sourcetime=1785907552946" target="_blank" rel="noopener">TAO のログイン ID と初期パスワードを確認するページを開く<svg class="ext" role="img" aria-label="新しいタブを開きます" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>．サインインを求められるので，大学のアカウントでサインインする．</span></li>
+    <li><span>2．</span><span><a href="https://meiji-univ.prod.gcp-jp.taocloud.org/login" target="_blank" rel="noopener">TAO のログインページを開く<svg class="ext" role="img" aria-label="新しいタブを開きます" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a>．確認した ID と初期パスワードでログインする．</span></li>
+    <li><span>3．</span><span>パスワードを変更する画面が出るので，新しいパスワードを決めて変更する．</span></li>
+    <li><span>4．</span><span>新しいパスワードを紙などに控える．</span></li>
+    <li><span>5．</span><span>いったんログアウトし，<strong>新しいパスワードでログインできること</strong>を確かめる．</span></li>
+  </ul>
+  <p class="warn"><strong>注意：</strong>変更したパスワードが分からなくなったときは，TAO のログイン画面からパスワードの再設定をしてください．確認テストを受ける前に，ログインできる状態にしておきます．</p>
+  <p class="note"><strong>補足：</strong>確認テストでも学期末試験でも，ログインには ID と<strong>変更後のパスワード</strong>を使います．初期パスワードは，変更したあとは使えません．</p>
 </section>
 
 <section class="step" aria-labelledby="s3">
-  <div class="step-head"><span class="num" aria-hidden="true">3</span><hgroup><h2 id="s3">確認テストを受ける</h2><p class="when">学期末試験の予行を兼ねます</p></hgroup></div>
+  <div class="step-head"><span class="num" aria-hidden="true">4</span><hgroup><h2 id="s3">確認テストを受ける</h2><p class="when">学期末試験の予行を兼ねます</p></hgroup></div>
   <p>確認テストは，期間内に自宅などから各自で受けます．手順は学期末試験と同じです．ここで一度通しておけば，当日に迷いません．</p>
 
   <h3>先にそろえるもの</h3>
@@ -188,14 +202,14 @@ footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); 
     <div><dt>認証コード</dt><dd>TAO でテストを始めるときに聞かれます．</dd></div>
     <div><dt>終了用パスワード</dt><dd>SEB を閉じるときに聞かれます．</dd></div>
   </dl>
-  <p class="warn"><strong>注意：始める前に．</strong>SEB が動くとほかのアプリを開けなくなります．上の3つの文字列と TAO の ID・パスワードは，紙に書くかスマートフォンに表示して，パソコンの外で見られるようにしてください．作業中のファイルは保存して閉じておきます．</p>
+  <p class="warn"><strong>注意：始める前に．</strong>SEB が動くとほかのアプリを開けなくなります．上の3つの文字列と TAO の ID・変更後のパスワードは，紙に書くかスマートフォンに表示して，パソコンの外で見られるようにしてください．作業中のファイルは保存して閉じておきます．</p>
 
   <h3>受ける手順</h3>
   <ul class="do">
         <li><span>1．</span><span>パソコンを電源につなぎ，インターネットにつながっていることを確かめる．</span></li>
         <li><span>2．</span><span>保存した<strong>試験ファイル</strong>を開く．立ち上がるまで1分ほどかかることがあります．</span></li>
         <li><span>3．</span><span><strong>開始用パスワード</strong>を入れて「Confirm」を押す．</span></li>
-        <li><span>4．</span><span>TAO のログイン画面が出るので，自分の <strong>ID とパスワード</strong>でログインする．</span></li>
+        <li><span>4．</span><span>TAO のログイン画面が出るので，自分の ID と<strong>変更後のパスワード</strong>でログインする．</span></li>
         <li><span>5．</span><span>一覧から受けるテストを選んで始める．<strong>認証コード</strong>を聞かれたら入力する．開始時刻より前は始められません．</span></li>
         <li><span>6．</span><span>問題に答える．問題は行き来できます．</span></li>
         <li><span>7．</span><span>最後まで答えたら，画面の案内に従って<strong>回答を提出</strong>する．</span></li>
@@ -217,6 +231,14 @@ footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); 
   <div class="step-head"><h2 id="s4">困ったとき</h2></div>
   <p>SEB が入らない，起動しないときは，確認テストの期間が終わる前に担当教員に相談してください．学期末試験の直前では対応が間に合いません．そのほかの場合は，当てはまる項目を開いてください．</p>
   <div>
+    <details>
+      <summary>ログインするたびにパスワード変更の画面が出る</summary>
+      <p>初期パスワードからの変更がまだ済んでいません．STEP 3 の手順で，ふだんのブラウザからパスワードを変更してください．変更が済むまで試験の画面には進めません．</p>
+    </details>
+    <details>
+      <summary>変更したパスワードを忘れた</summary>
+      <p>TAO のログイン画面からパスワードの再設定をしてください．再設定したら，新しいパスワードでログインできることを確かめておきます．</p>
+    </details>
     <details>
       <summary>パスワードが通らない</summary>
       <p>SEB の中は英語配列です．大文字と小文字，数字の 0 と英字の O，記号の位置を確かめてください．Caps Lock が入っていないかも見てください．</p>
@@ -241,7 +263,7 @@ footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); 
 </section>
 
 <section class="step" aria-labelledby="s5">
-  <div class="step-head"><span class="num" aria-hidden="true">4</span><hgroup><h2 id="s5">学期末試験に備える</h2><p class="when">試験の前日までに</p></hgroup></div>
+  <div class="step-head"><span class="num" aria-hidden="true">5</span><hgroup><h2 id="s5">学期末試験に備える</h2><p class="when">試験の前日までに</p></hgroup></div>
   <p>学期末試験は教室で受けます．確認テストと違う点は2つです．</p>
   <ul class="plain">
     <li>自宅の回線ではなく，<strong>大学のネットワーク</strong>につないで受けます．</li>
@@ -251,7 +273,7 @@ footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); 
   <ul class="check" id="checklist">
     <li><label><input type="checkbox" id="c1"><span>受験に使う自分のパソコンを用意した．</span></label></li>
     <li><label><input type="checkbox" id="c2"><span>SEB を入れて，入ったことを確かめた．</span></label></li>
-    <li><label><input type="checkbox" id="c3"><span>自分の TAO のログイン ID とパスワードを確かめた．</span></label></li>
+    <li><label><input type="checkbox" id="c3"><span>TAO のパスワードを変更し，新しいパスワードでログインできることを確かめた．</span></label></li>
     <li><label><input type="checkbox" id="c4"><span>確認テストを SEB で受けて，提出と終了までできた．</span></label></li>
     <li><label><input type="checkbox" id="c6"><span>開始と終了の手順，してはいけないこと3つを読み直した．</span></label></li>
     <li><label><input type="checkbox" id="c7"><span>パソコンを十分に充電した．またはバッテリーを用意した．</span></label></li>
@@ -265,7 +287,8 @@ footer{color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); 
     <li><a href="https://github.com/SafeExamBrowser/seb-win-refactoring/releases/download/v3.10.3/SEB_3.10.3.960_SetupBundle.exe">Safe Exam Browser 3.10.3 のダウンロード（Windows，exe ファイル，約400MB）</a><span>押すとダウンロードが始まります．</span></li>
     <li><a href="https://github.com/SafeExamBrowser/seb-mac/releases/download/3.7.2/SafeExamBrowser-3.7.2.dmg">Safe Exam Browser 3.7.2 のダウンロード（Mac，dmg ファイル，約11MB）</a><span>押すとダウンロードが始まります．</span></li>
     <li><a href="https://safeexambrowser.org/download_en.html" target="_blank" rel="noopener">Safe Exam Browser の公式サイト（ダウンロードページ）<svg class="ext" role="img" aria-label="新しいタブを開きます" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a><span>英語のページです．</span></li>
-    <li><a href="https://apps.powerapps.com/play/e/default-bac80645-f7dd-462a-85eb-c5372378adf1/a/7f9819e1-3db0-449d-9dfb-a5c1a5807baf?tenantId=bac80645-f7dd-462a-85eb-c5372378adf1&amp;hint=9298546f-ddb6-4b56-a845-d653e5142177&amp;sourcetime=1785907552946" target="_blank" rel="noopener">TAO のログイン ID とパスワードを確認するページ<svg class="ext" role="img" aria-label="新しいタブを開きます" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a><span>大学のアカウントでのサインインが必要です．</span></li>
+    <li><a href="https://apps.powerapps.com/play/e/default-bac80645-f7dd-462a-85eb-c5372378adf1/a/7f9819e1-3db0-449d-9dfb-a5c1a5807baf?tenantId=bac80645-f7dd-462a-85eb-c5372378adf1&amp;hint=9298546f-ddb6-4b56-a845-d653e5142177&amp;sourcetime=1785907552946" target="_blank" rel="noopener">TAO のログイン ID と初期パスワードを確認するページ<svg class="ext" role="img" aria-label="新しいタブを開きます" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a><span>大学のアカウントでのサインインが必要です．</span></li>
+    <li><a href="https://meiji-univ.prod.gcp-jp.taocloud.org/login" target="_blank" rel="noopener">TAO のログインページ<svg class="ext" role="img" aria-label="新しいタブを開きます" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg></a><span>パスワードの変更と再設定に使います．試験のときは，試験ファイルから開きます．</span></li>
   </ul>
 </section>
 
