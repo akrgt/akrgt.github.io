@@ -784,11 +784,11 @@ function PresApp() {
     onClick: () => setShowAll(!showAll)
   }, showAll ? `▲ Collapse` : `▼ Show all ${filtered.length} presentations`)), React.createElement("div", {
     className: "pres-footnote"
-  }, document.documentElement.lang === "en" ? React.createElement(React.Fragment, null, "Over ", React.createElement("strong", null, "127 talks and conference presentations"), " are listed on", React.createElement("a", {
+  }, document.documentElement.lang === "en" ? React.createElement(React.Fragment, null, "The full list of talks and conference presentations is on", React.createElement("a", {
     href: "https://researchmap.jp/akiragoto/presentations",
     target: "_blank",
     rel: "noopener"
-  }, " researchmap"), ".") : React.createElement(React.Fragment, null, "researchmap \u306B\u306F ", React.createElement("strong", null, "127\u4EF6\u4EE5\u4E0A"), " \u306E\u8B1B\u6F14\u30FB\u53E3\u982D\u767A\u8868\u304C\u767B\u9332\u3055\u308C\u3066\u3044\u307E\u3059\u3002\u6700\u65B0\u30EA\u30B9\u30C8\u306F", React.createElement("a", {
+  }, " researchmap"), ".") : React.createElement(React.Fragment, null, "\u8B1B\u6F14\u30FB\u53E3\u982D\u767A\u8868\u306E\u4E00\u89A7\u306F", React.createElement("a", {
     href: "https://researchmap.jp/akiragoto/presentations",
     target: "_blank",
     rel: "noopener"
